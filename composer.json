@@ -58,7 +58,7 @@
         "tecnick.com/tcpdf": "~6.0"
     },
     "require-dev": {
-        "aws/aws-sdk-php": "3.288.1",
+        "aws/aws-sdk-php": "3.416.0",
         "phpunit/phpunit": "~8.5",
         "facebook/xhprof": "dev-master",
         "phpseclib/phpseclib": "~2.0.45",
